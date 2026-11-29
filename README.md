@@ -9,6 +9,8 @@
 
 [개발 포트폴리오 보기 ↗](https://hyungminyoon1.github.io/)
 
+I built document search for Nodease and run WEB LAB, where you can draw, make music, and experiment with logic circuits in your browser.
+
 ![Python, FastAPI](assets/python-fastapi.svg) ![PostgreSQL, JavaScript](assets/postgresql-javascript.svg)
 
 ## Nodease
