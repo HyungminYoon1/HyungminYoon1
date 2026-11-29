@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="238" height="32" viewBox="0 0 238 32" role="img" aria-label="PostgreSQL, JavaScript">
+<title>PostgreSQL, JavaScript</title>
+<g transform="translate(0,2)"><rect x=".5" y=".5" width="117" height="27" rx="6" fill="#14272a" stroke="#476064"/>
+  <g fill="none" stroke="#9cc9e3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="14" cy="9" rx="6.5" ry="2.7"/><path d="M7.5 9v10c0 3.6 13 3.6 13 0V9m-13 5c0 3.6 13 3.6 13 0"/></g>
+  <text x="31" y="18.8" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#f0eee4">PostgreSQL</text></g>
+<g transform="translate(124,2)"><rect x=".5" y=".5" width="113" height="27" rx="6" fill="#14272a" stroke="#476064"/>
+  <g fill="none" stroke="#edca83" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11 7c-3 0-3 1.4-3 3.4V12c0 1.1-.5 1.8-2.4 2 1.9.2 2.4.9 2.4 2v1.6c0 2 0 3.4 3 3.4m6-14c3 0 3 1.4 3 3.4V12c0 1.1.5 1.8 2.4 2-1.9.2-2.4.9-2.4 2v1.6c0 2 0 3.4-3 3.4"/></g>
+  <text x="31" y="18.8" font-family="Segoe UI,Arial,sans-serif" font-size="13.5" font-weight="600" fill="#f0eee4">JavaScript</text></g>
+</svg>
