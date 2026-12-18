@@ -11,6 +11,9 @@
 
 I built document search for Nodease and run WEB LAB, where you can draw, make music, and experiment with logic circuits in your browser.
 
+서울사이버대학교 컴퓨터공학과 재학<br>
+정보처리기사 취득 · 2026
+
 ![Python, FastAPI](assets/python-fastapi.svg) ![PostgreSQL, JavaScript](assets/postgresql-javascript.svg)
 
 ## Nodease
